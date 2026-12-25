@@ -19,7 +19,7 @@ public class TransactionEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private Long id;
+    private String id;
     private  Double amount;
     private Double txFee;
     private String sender ;
